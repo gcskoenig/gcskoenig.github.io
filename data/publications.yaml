@@ -27,6 +27,8 @@ items:
     links:
       - label: "v2 (PDF)"
         url: "/pdf/publications/koenig2026validity.pdf"
+      - label: "Checklist"
+        url: "https://sbordt.github.io/fmr-checklist/"
 
   - year: 2026
     title: "Explainable AI isn't enough! Rethinking algorithmic contestability"
