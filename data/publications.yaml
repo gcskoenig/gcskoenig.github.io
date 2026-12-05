@@ -1,7 +1,16 @@
 # Publication list for the homepage. Newest first; the page renders them in
 # this order. `url` and `linklabel` are optional - omit both for entries with
 # no public link yet. `note` shows before the link, `award` after it.
+# `links` is an optional list of further links (`label`, `url`), shown right
+# after the main link, e.g. a newer version of a paper hosted under /pdf/.
 items:
+  - year: 2026
+    title: "When EU courts ask for explanations, is XAI fit for purpose?"
+    authors: "M. Seyfert, V. M. Makuwaza, G. König, T. Freiesleben, E. Bougiakiotis, M. Finck, U. von Luxburg, K. Meding"
+    venue: "arXiv:2612.04020"
+    url: "https://arxiv.org/abs/2612.04020"
+    linklabel: "arXiv"
+
   - year: 2026
     title: "We need explanation cards to connect explanation algorithms to the real world"
     authors: "E. Günther, B. Szabados, K. Meding, G. König, S. Bordt, U. von Luxburg"
@@ -10,11 +19,14 @@ items:
     linklabel: "arXiv"
 
   - year: 2026
-    title: "Validity threats for foundation model research"
+    title: "A framework and checklist for validity threats in foundation model research"
     authors: "G. König, M. Pawelczyk, U. von Luxburg, S. Bordt"
     venue: "arXiv:2606.05029"
     url: "https://arxiv.org/abs/2606.05029"
     linklabel: "arXiv"
+    links:
+      - label: "v2 (PDF)"
+        url: "/pdf/publications/koenig2026validity.pdf"
 
   - year: 2026
     title: "Explainable AI isn't enough! Rethinking algorithmic contestability"
