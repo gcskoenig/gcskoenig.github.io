@@ -53,6 +53,29 @@
     </ol>
   </section>
 
+  {{ with hugo.Data.talks.items }}
+  <section>
+    <div class="sechead"><h2>Talks</h2></div>
+    <ol class="pubs">
+      {{ range . }}
+      {{ $date := time.AsTime .date }}
+      <li>
+        <div class="yr">{{ $date.Year }}</div>
+        <div>
+          <div class="t">{{ with .url }}<a href="{{ . }}">{{ end }}{{ .title }}{{ if .url }}</a>{{ end }}</div>
+          {{ with .host }}<div class="a">{{ . }}</div>{{ end }}
+          <div class="meta">
+            <span class="venue">{{ .venue }}</span>
+            <span class="note">{{ $date | time.Format "2 January 2006" }}</span>
+            {{ if .url }}<a class="pdf" href="{{ .url }}">{{ default "Slides" .linklabel }}</a>{{ end }}
+          </div>
+        </div>
+      </li>
+      {{ end }}
+    </ol>
+  </section>
+  {{ end }}
+
   {{ partial "footer.html" . }}
 
 </main>

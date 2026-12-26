@@ -1,0 +1,8 @@
+# Talks for the homepage. Newest first; the page renders them in this order.
+# `date` is YYYY-MM-DD. `host` (the group or event) and `url` (slides or a
+# recording, with `linklabel`) are optional.
+items:
+  - date: "2026-12-17"
+    title: "Can XAI address the rights and needs of individuals affected by algorithmic decisions?"
+    host: "Group of Gitta Kutyniok"
+    venue: "LMU Munich"
