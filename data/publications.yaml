@@ -4,6 +4,18 @@
 # `links` is an optional list of further links (`label`, `url`), shown right
 # after the main link, e.g. a newer version of a paper hosted under /pdf/.
 items:
+  - year: 2027
+    title: "A framework and checklist for validity threats in foundation model research"
+    authors: "G. König, M. Pawelczyk, U. von Luxburg, S. Bordt"
+    venue: "ICLR"
+    url: "https://arxiv.org/abs/2606.05029"
+    linklabel: "arXiv"
+    links:
+      - label: "v2 (PDF)"
+        url: "/pdf/publications/koenig2026validity.pdf"
+      - label: "Checklist"
+        url: "https://sbordt.github.io/fmr-checklist/"
+
   - year: 2026
     title: "When EU courts ask for explanations, is XAI fit for purpose?"
     authors: "M. Seyfert, V. M. Makuwaza, G. König, T. Freiesleben, E. Bougiakiotis, M. Finck, U. von Luxburg, K. Meding"
@@ -17,18 +29,6 @@ items:
     venue: "AIES"
     url: "https://arxiv.org/abs/2606.16786"
     linklabel: "arXiv"
-
-  - year: 2026
-    title: "A framework and checklist for validity threats in foundation model research"
-    authors: "G. König, M. Pawelczyk, U. von Luxburg, S. Bordt"
-    venue: "arXiv:2606.05029"
-    url: "https://arxiv.org/abs/2606.05029"
-    linklabel: "arXiv"
-    links:
-      - label: "v2 (PDF)"
-        url: "/pdf/publications/koenig2026validity.pdf"
-      - label: "Checklist"
-        url: "https://sbordt.github.io/fmr-checklist/"
 
   - year: 2026
     title: "Explainable AI isn't enough! Rethinking algorithmic contestability"
